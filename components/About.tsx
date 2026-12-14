@@ -137,7 +137,7 @@ export default function About() {
             {/* Portrait */}
             <motion.div {...up(0.1)} className="relative w-full aspect-[3/4] bg-[#F0EEE9] overflow-hidden">
               <Image
-                src="/matilda-new.jpg"
+                src="/matilda-v2.jpg"
                 alt="Matilda Matsdotter"
                 fill
                 className="object-cover object-bottom"
