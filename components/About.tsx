@@ -140,8 +140,7 @@ export default function About() {
                 src="/matilda-new.jpg"
                 alt="Matilda Matsdotter"
                 fill
-                className="object-cover"
-                style={{ objectPosition: '50% 30%' }}
+                className="object-cover object-center"
                 sizes="(max-width: 768px) 100vw, 50vw"
                 quality={90}
                 priority
